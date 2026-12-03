@@ -7,6 +7,7 @@ const DELAI_MS = 200;
 const plateau = document.getElementById("plateau");
 const boutonLancer = document.getElementById("bouton-lancer");
 const boutonPas = document.getElementById("bouton-pas");
+const boutonEffacer = document.getElementById("bouton-effacer");
 
 let grille = creerGrille(LARGEUR, HAUTEUR);
 let enMarche = false;
@@ -120,6 +121,11 @@ boutonLancer.addEventListener("click", () => {
 
 boutonPas.addEventListener("click", () => {
   tour();
+});
+
+boutonEffacer.addEventListener("click", () => {
+  grille = creerGrille(LARGEUR, HAUTEUR);
+  afficher();
 });
 
 // Démarrage : grille remplie au hasard, et le jeu se lance tout seul.
