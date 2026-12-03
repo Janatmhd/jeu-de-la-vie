@@ -1,7 +1,7 @@
 // Jeu de la vie de Conway, généré selon vos spécifications.
 
-const LARGEUR = 30;
-const HAUTEUR = 30;
+const LARGEUR = 200;
+const HAUTEUR = 200;
 const DELAI_MS = 200;
 
 const plateau = document.getElementById("plateau");
