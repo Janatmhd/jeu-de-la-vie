@@ -38,4 +38,5 @@ Le client, un site de vulgarisation scientifique, veut une page web où l'on peu
 - **EF-11** — Un bouton « Pas à pas » fait avancer le jeu d'une seule génération.
 - **EF-12** — Un bouton « Effacer » vide la grille.
 - **EF-13** — Un bouton « Hasard » remplit la grille au hasard.
+- **EF-14** — La page affiche « Génération : N ». N augmente de 1 à chaque tour et revient à 0 quand on efface.
 _Chaque nouvelle exigence s'écrit ici avant d'être codée : EF-11, EF-12…_
