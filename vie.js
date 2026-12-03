@@ -130,6 +130,8 @@ boutonPas.addEventListener("click", () => {
 
 boutonEffacer.addEventListener("click", () => {
   grille = creerGrille(LARGEUR, HAUTEUR);
+  generation = 0;
+  compteur.textContent = "Génération : 0";
   afficher();
 });
 
