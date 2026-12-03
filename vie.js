@@ -9,11 +9,13 @@ const boutonLancer = document.getElementById("bouton-lancer");
 const boutonPas = document.getElementById("bouton-pas");
 const boutonEffacer = document.getElementById("bouton-effacer");
 const boutonHasard = document.getElementById("bouton-hasard");
+const compteur = document.getElementById("compteur");
 
 let grille = creerGrille(LARGEUR, HAUTEUR);
 let enMarche = false;
 let minuteur = null;
 
+let generation = 0;
 // Crée une grille de cases mortes (false).
 function creerGrille(largeur, hauteur) {
   const nouvelleGrille = [];
@@ -97,6 +99,8 @@ function afficher() {
 // Un tour de jeu : calcule la génération suivante, puis l'affiche.
 function tour() {
   grille = generationSuivante(grille);
+  generation++;
+  compteur.textContent = "Génération : " + generation;
   afficher();
 }
 
