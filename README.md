@@ -40,4 +40,5 @@ Le client, un site de vulgarisation scientifique, veut une page web où l'on peu
 - **EF-13** — Un bouton « Hasard » remplit la grille au hasard.
 - **EF-14** — La page affiche « Génération : N ». N augmente de 1 à chaque tour et revient à 0 quand on efface.
 -  **EF-15** — La grille fait 200 × 200 cases.
+- **EF-16** — Une génération se calcule et s'affiche en moins de 50 ms : la grille est dessinée dans un canvas.
 _Chaque nouvelle exigence s'écrit ici avant d'être codée : EF-11, EF-12…_
