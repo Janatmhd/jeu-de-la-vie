@@ -4,7 +4,8 @@ const LARGEUR = 200;
 const HAUTEUR = 200;
 const DELAI_MS = 200;
 
-const plateau = document.getElementById("plateau");
+const toile = document.getElementById("toile");
+const contexte = toile.getContext("2d");
 const boutonLancer = document.getElementById("bouton-lancer");
 const boutonPas = document.getElementById("bouton-pas");
 const boutonEffacer = document.getElementById("bouton-effacer");
@@ -79,19 +80,17 @@ function generationSuivante(grille) {
   } 
   return nouvelle; 
 }
-// Dessine la grille : une div par case, et un clic change l'état de la case.
+
+// Dessine la grille dans le canvas : un carré vert par case vivante.
 function afficher() {
-  plateau.innerHTML = "";
-  plateau.style.gridTemplateColumns = `repeat(${LARGEUR}, 1fr)`;
+  contexte.clearRect(0, 0, toile.width, toile.height);
+  const tailleCase = toile.width / LARGEUR; // 600 / 200 = 3 pixels
+  contexte.fillStyle = "#2e7d4f";
   for (let y = 0; y < HAUTEUR; y++) {
     for (let x = 0; x < LARGEUR; x++) {
-      const caseElement = document.createElement("div");
-      caseElement.className = grille[y][x] ? "case vivante" : "case";
-      caseElement.addEventListener("click", () => {
-        grille[y][x] = !grille[y][x];
-        afficher();
-      });
-      plateau.append(caseElement);
+      if (grille[y][x]) {
+        contexte.fillRect(x * tailleCase, y * tailleCase, tailleCase, tailleCase);
+      }
     }
   }
 }
