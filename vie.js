@@ -140,12 +140,10 @@ boutonHasard.addEventListener("click", () => {
 });
 
 toile.addEventListener("click", (evenement) => {
-  const x = Math.floor(evenement.offsetX / toile.clientWidth * LARGEUR);
-  const y = Math.floor(evenement.offsetY / toile.clientHeight * HAUTEUR);
-  if (x >= 0 && x < LARGEUR && y >= 0 && y < HAUTEUR) {
-    grille[y][x] = !grille[y][x];
-    afficher();
-  }
+  const x = Math.floor(evenement.offsetX / (toile.clientWidth / LARGEUR));
+  const y = Math.floor(evenement.offsetY / (toile.clientHeight / HAUTEUR));
+  grille[y][x] = !grille[y][x];
+  afficher();
 });
 
 // Démarrage : grille remplie au hasard, et le jeu se lance tout seul.
