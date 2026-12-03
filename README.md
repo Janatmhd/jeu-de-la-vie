@@ -36,4 +36,5 @@ Le client, un site de vulgarisation scientifique, veut une page web où l'on peu
 ## 6. Évolutions
 
 - **EF-11** — Un bouton « Pas à pas » fait avancer le jeu d'une seule génération.
+- **EF-12** — Un bouton « Effacer » vide la grille.
 _Chaque nouvelle exigence s'écrit ici avant d'être codée : EF-11, EF-12…_
