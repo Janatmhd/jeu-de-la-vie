@@ -14,7 +14,7 @@ Le client, un site de vulgarisation scientifique, veut une page web où l'on peu
 
 ## 2. Le monde
 
-- **EF-02** — Le monde est une grille de 30 × 30 cases. Chaque case est vivante ou morte. Les cases hors de la grille comptent comme mortes.
+- **EF-02** — Le monde est une grille de 200 × 200 cases. Chaque case est vivante ou morte. Les cases hors de la grille comptent comme mortes.
 - **EF-03** — Les voisines d'une case sont les 8 cases qui l'entourent : les 4 qui la touchent par un côté et les 4 en diagonale.
 
 ## 3. Les règles
