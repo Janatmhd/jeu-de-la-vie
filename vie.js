@@ -8,6 +8,7 @@ const plateau = document.getElementById("plateau");
 const boutonLancer = document.getElementById("bouton-lancer");
 const boutonPas = document.getElementById("bouton-pas");
 const boutonEffacer = document.getElementById("bouton-effacer");
+const boutonHasard = document.getElementById("bouton-hasard");
 
 let grille = creerGrille(LARGEUR, HAUTEUR);
 let enMarche = false;
@@ -125,6 +126,11 @@ boutonPas.addEventListener("click", () => {
 
 boutonEffacer.addEventListener("click", () => {
   grille = creerGrille(LARGEUR, HAUTEUR);
+  afficher();
+});
+
+boutonHasard.addEventListener("click", () => {
+  remplirAuHasard();
   afficher();
 });
 
